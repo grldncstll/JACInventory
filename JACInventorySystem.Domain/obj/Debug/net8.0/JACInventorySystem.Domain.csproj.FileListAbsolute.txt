@@ -1,0 +1,15 @@
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\bin\Debug\net8.0\JACInventorySystem.Domain.deps.json
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\bin\Debug\net8.0\JACInventorySystem.Domain.runtimeconfig.json
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\bin\Debug\net8.0\JACInventorySystem.Domain.dll
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\bin\Debug\net8.0\JACInventorySystem.Domain.pdb
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.csproj.AssemblyReference.cache
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.AssemblyInfoInputs.cache
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.AssemblyInfo.cs
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.sourcelink.json
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.dll
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\refint\JACInventorySystem.Domain.dll
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.pdb
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\JACInventorySystem.Domain.genruntimeconfig.cache
+C:\Users\geral\Source\Repos\JACInventorySystem.Web\JACInventorySystem.Domain\obj\Debug\net8.0\ref\JACInventorySystem.Domain.dll
